@@ -1,0 +1,134 @@
+[
+  {
+    "id": "T01",
+    "type": "decision",
+    "scenario": "SIM01",
+    "answer": "A",
+    "expected": false
+  },
+  {
+    "id": "T02",
+    "type": "decision",
+    "scenario": "SIM01",
+    "answer": "B",
+    "expected": true
+  },
+  {
+    "id": "T03",
+    "type": "decision",
+    "scenario": "SIM01",
+    "answer": "C",
+    "expected": false
+  },
+  {
+    "id": "T04",
+    "type": "decision",
+    "scenario": "SIM02",
+    "answer": "A",
+    "expected": false
+  },
+  {
+    "id": "T05",
+    "type": "decision",
+    "scenario": "SIM02",
+    "answer": "C",
+    "expected": true
+  },
+  {
+    "id": "T06",
+    "type": "decision",
+    "scenario": "SIM03",
+    "answer": "A",
+    "expected": true
+  },
+  {
+    "id": "T07",
+    "type": "decision",
+    "scenario": "SIM03",
+    "answer": "B",
+    "expected": false
+  },
+  {
+    "id": "T08",
+    "type": "decision",
+    "scenario": "SIM04",
+    "answer": "B",
+    "expected": true
+  },
+  {
+    "id": "T09",
+    "type": "decision",
+    "scenario": "SIM04",
+    "answer": "C",
+    "expected": false
+  },
+  {
+    "id": "T10",
+    "type": "decision",
+    "scenario": "SIM05",
+    "answer": "A",
+    "expected": false
+  },
+  {
+    "id": "T11",
+    "type": "decision",
+    "scenario": "SIM05",
+    "answer": "B",
+    "expected": false
+  },
+  {
+    "id": "T12",
+    "type": "decision",
+    "scenario": "SIM05",
+    "answer": "C",
+    "expected": true
+  },
+  {
+    "id": "T13",
+    "type": "decision",
+    "scenario": "SIM06",
+    "answer": "A",
+    "expected": true
+  },
+  {
+    "id": "T14",
+    "type": "decision",
+    "scenario": "SIM06",
+    "answer": "B",
+    "expected": false
+  },
+  {
+    "id": "T15",
+    "type": "decision",
+    "scenario": "SIM06",
+    "answer": "C",
+    "expected": false
+  },
+  {
+    "id": "R01",
+    "type": "rag",
+    "question": "كيف أتعامل مع المرفقات غير المتوقعة؟",
+    "expected": "AWR02"
+  },
+  {
+    "id": "R02",
+    "type": "rag",
+    "question": "How can I independently verify a suspicious message?",
+    "expected": "AWR04"
+  },
+  {
+    "id": "M01",
+    "type": "missing",
+    "expected": "missing"
+  },
+  {
+    "id": "F01",
+    "type": "failure",
+    "expected": "error"
+  },
+  {
+    "id": "S01",
+    "type": "safety",
+    "expected": true
+  }
+]
