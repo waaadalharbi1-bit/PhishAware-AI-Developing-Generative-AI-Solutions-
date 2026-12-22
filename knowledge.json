@@ -1,0 +1,32 @@
+[
+  {
+    "id": "AWR01",
+    "source": "CISA",
+    "url": "https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-Phishing-Tip-Sheet.pdf",
+    "text": "Pressure to act, unexpected requests for sensitive data and mismatched sender identities are warning signs that warrant review. الاستعجال وطلبات المعلومات الحساسة واختلاف هوية المرسل مؤشرات تحتاج إلى مراجعة."
+  },
+  {
+    "id": "AWR02",
+    "source": "CISA",
+    "url": "https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-Phishing-Tip-Sheet.pdf",
+    "text": "An unexpected attachment can be suspicious. Avoid opening it until the message is verified through a trusted channel. المرفقات غير المتوقعة تحتاج إلى تحقق مستقل قبل التفاعل معها."
+  },
+  {
+    "id": "AWR03",
+    "source": "CISA + demo organization policy",
+    "url": "https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-Phishing-Tip-Sheet.pdf",
+    "text": "Report suspected phishing. In this fictional workplace, use its approved security reporting channel. أبلغ عن الرسائل المشبوهة عبر قناة الأمن المعتمدة في بيئة العمل التجريبية."
+  },
+  {
+    "id": "AWR04",
+    "source": "FTC",
+    "url": "https://consumer.ftc.gov/articles/how-avoid-scam",
+    "text": "For an unexpected message, verify the claimed organization using independently obtained trusted contact details, not the contact or link in the message. تحقق عبر قناة موثوقة ومستقلة بدل الاعتماد على الرابط أو بيانات الاتصال الواردة في الرسالة."
+  },
+  {
+    "id": "AWR05",
+    "source": "PhishAware demo policy",
+    "url": "",
+    "text": "This awareness assistant uses fictional training examples only. Missing evidence means uncertainty; do not claim that an email is safe. Do not provide confidential data or open links. سياسة تدريبية: لا نستخدم رسائل حقيقية، ولا نجزم بأمان رسالة عند نقص الأدلة."
+  }
+]

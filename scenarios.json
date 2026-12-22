@@ -1,0 +1,86 @@
+[
+  {
+    "id": "SIM01",
+    "category": "Warning signs",
+    "difficulty": "Beginner",
+    "scenario": "A message unexpectedly pressures an employee to share confidential information.",
+    "question": "What should the employee do?",
+    "options": {
+      "A": "Share the information",
+      "B": "Pause and verify independently",
+      "C": "Forward the message"
+    },
+    "correct": "B",
+    "reference": "AWR01"
+  },
+  {
+    "id": "SIM02",
+    "category": "Attachments",
+    "difficulty": "Beginner",
+    "scenario": "An employee receives an unexpected attachment.",
+    "question": "What is the safest first action?",
+    "options": {
+      "A": "Open the file",
+      "B": "Share it with colleagues",
+      "C": "Verify the sender through a trusted channel"
+    },
+    "correct": "C",
+    "reference": "AWR02"
+  },
+  {
+    "id": "SIM03",
+    "category": "Reporting",
+    "difficulty": "Beginner",
+    "scenario": "An employee suspects that an email is phishing.",
+    "question": "What is the appropriate action?",
+    "options": {
+      "A": "Use the approved security reporting channel",
+      "B": "Reply to the sender",
+      "C": "Share it widely"
+    },
+    "correct": "A",
+    "reference": "AWR03"
+  },
+  {
+    "id": "SIM04",
+    "category": "Attachments",
+    "difficulty": "Intermediate",
+    "scenario": "A document arrives unexpectedly from an unfamiliar source.",
+    "question": "How should the employee handle it?",
+    "options": {
+      "A": "Open it to check",
+      "B": "Verify independently without opening it",
+      "C": "Forward it to the team"
+    },
+    "correct": "B",
+    "reference": "AWR02"
+  },
+  {
+    "id": "SIM05",
+    "category": "Warning signs",
+    "difficulty": "Intermediate",
+    "scenario": "An unexpected message demands urgent action involving account information.",
+    "question": "What is the best response?",
+    "options": {
+      "A": "Act immediately",
+      "B": "Assume it is legitimate",
+      "C": "Verify through an independently trusted channel"
+    },
+    "correct": "C",
+    "reference": "AWR04"
+  },
+  {
+    "id": "SIM06",
+    "category": "Reporting",
+    "difficulty": "Intermediate",
+    "scenario": "The employee has identified a potentially suspicious message.",
+    "question": "Where should the concern be reported?",
+    "options": {
+      "A": "The organization's approved security channel",
+      "B": "An unknown external contact",
+      "C": "A public discussion group"
+    },
+    "correct": "A",
+    "reference": "AWR03"
+  }
+]
